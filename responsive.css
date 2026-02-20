@@ -1,0 +1,168 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+}
+
+ header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header{
+    background: pink;
+    color: #f4f4f4;
+    padding: 20px 0;
+    border-bottom: 3px solid black;
+    
+}
+
+.branding{
+    
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.branding h1{
+    font-size: 24px;
+}
+
+.highlight{
+    color: green;
+}
+
+ .logo{
+    height: 50px;
+    width: 50px;
+    object-fit: cover;
+    
+}
+
+nav ul{
+   list-style: none;
+   display: flex;
+   gap: 20px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.current a{
+    color: green;
+}
+
+nav a:hover{
+    color: black;
+}
+
+#showcase{
+    background: grey;
+    min-height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#showcase .container{ max-width: 700px;}
+
+#showcase h1{
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+#showcase p{
+    font-size: 18px;
+}
+
+#Newsletter{
+    background: gray;
+    padding: 40px 0;
+    text-align: center;
+}
+#Newsletter form{
+    margin-top: 20px;
+}
+
+#Newsletter input{
+    padding: 10px;
+    background: pink;
+    border: none;
+    color: #f4f4f4;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#Newsletter button:hover{
+background: hotpink;
+}
+
+#Boxes .container{
+    display: flex;
+    gap: 200px;
+    text-align: center;
+}
+
+.box{
+    background: white;
+    padding: 20px;
+    flex: 1;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0.5, 1);
+    gap: 10px;
+}
+
+.box i{
+    font-size: 40x;
+    color: green;
+    margin-bottom: 10px;
+}
+
+footer{
+    background: pink;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+@media ( max-width: 768px){
+    header .container{
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    
+    nav ul{
+        flex-direction: row;
+        margin-top: 15px;
+        gap: 15px;
+    }
+
+    #showcase h1{
+        font-size: 32px;
+    }
+    #showcase p{
+        font-size: 15px;
+    }
+
+    #Boxes .container{
+        flex-direction: row;
+        gap: 5px;
+    }
+
+}
+
